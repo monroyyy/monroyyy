@@ -1,6 +1,6 @@
 ### Jorge Monroy
 
-Estudiante de Ingeniería en Computación en la UAEM (Atlacomulco).  
+Estudiante de Ingeniería en Computación en la UAEMex.  
 Me gusta desarrollar aplicaciones web full-stack y proyectos que conectan software con hardware (IoT, robótica y visión artificial).
 
 **Tecnologías con las que trabajo:**  
