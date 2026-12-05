@@ -1,7 +1,7 @@
 ### Jorge Monroy
 
 Estudiante de Ingeniería en Computación en la UAEM (Atlacomulco).  
-Me gusta desarrollar aplicaciones web full-stack y proyectos que conectan software con hardware (IoT, robótica y visión artificial). Actualmente busco prácticas profesionales en desarrollo de software.
+Me gusta desarrollar aplicaciones web full-stack y proyectos que conectan software con hardware (IoT, robótica y visión artificial).
 
 **Tecnologías con las que trabajo:**  
 Java · Spring Boot · React · MySQL · Docker · Python · OpenCV · ESP32 · MQTT
